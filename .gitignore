@@ -1,0 +1,12 @@
+# Executables and build outputs
+*.out
+*.o
+*.exe
+*.app
+a.out
+
+# IDE and System files
+.vscode/
+.idea/
+.DS_Store
+*.swp
